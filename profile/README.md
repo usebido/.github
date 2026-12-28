@@ -1,41 +1,21 @@
-# Bido
+# Bido 🪼
 
-Bido is the universal checkout layer for agentic commerce.
+Bido is an AI-powered procurement platform built to simplify global purchasing.
 
-We enable AI agents to discover products, select the best option, and complete purchases across online stores without forcing users to leave the conversation.
+We help companies source products, connect with suppliers, and manage procurement operations through a single intelligent platform.
 
-Instead of integrating every merchant individually, Bido combines product discovery, intent matching, payment authorization, and browser-based checkout execution into a single infrastructure layer.
+Our mission is to make procurement more autonomous, efficient, and accessible across global supply chains.
 
-## What Bido does
+## What we do
 
-- Searches products across ecommerce stores
-- Understands user purchase intent
-- Returns structured product recommendations
-- Collects shipping and payment authorization securely
-- Executes checkout on the merchant website
-- Tracks the purchase until completion
+- Procurement automation
+- Global supplier sourcing
+- Quotation and purchasing management
+- Supplier relationship management
+- Procurement intelligence
 
-## Interfaces
+## Learn more
 
-Bido can power commerce inside:
+Visit [usebido.com](https://usebido.com).
 
-- ChatGPT and MCP clients
-- WhatsApp
-- Instagram
-- SMS and messaging agents
-- AI assistants and agent applications
-
-## Architecture
-
-```text
-User request
-    ↓
-Intent and product matching
-    ↓
-Merchant and product selection
-    ↓
-Secure payment authorization
-    ↓
-Automated merchant checkout
-    ↓
-Order confirmation
+**We exist so the line never stops.**
